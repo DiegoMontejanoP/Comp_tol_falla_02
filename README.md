@@ -103,3 +103,5 @@ Limitaciones
 1. Intervalo fijo: El intervalo de 5 segundos no es configurable dinámicamente.
 2. Dependencia del sistema: El programa debe ejecutarse en un entorno donde Python
 esté disponible.
+
+tests

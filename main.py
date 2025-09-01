@@ -33,6 +33,7 @@ def main():
             time.sleep(1)
     except KeyboardInterrupt:
 
+#test
         print("\nPrograma detenido manualmente.")
 if __name__ == "__main__":
     main()
