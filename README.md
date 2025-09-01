@@ -3,15 +3,19 @@
 <span style="color:lightblue">Capturas</span>.
 ![0201](https://drive.google.com/uc?id=17pa8SJ_ifwJNyhbWE3kp1wlytViYxp-8)
 ![0202](https://drive.google.com/uc?id=1oSApTVT3egzTrzIgLxJmtUZlgba12OG4)
+
 Empiezan los archivos vacíos, en caso de no existir backup.txt se crea
 
 ![0203](https://drive.google.com/uc?id=1wL63cItnWRftN7uS04myygPP5pXLxSKf)
+
 Se aplica el guardado cada 5 segundos
 
 ![0204](https://drive.google.com/uc?id=1PRj1azslFqmJ2L_D6pb6_Y5kxuz2fcTa)
+
 Antes del siguiente backup
 
 ![0205](https://drive.google.com/uc?id=1xHbPLHjisC29OGyyEBg20rZ1bjXcgTU2)
+
 Después, aunque en interfaz no se muestre instantáneamente se nota con los meta datos
 
 <span style="color:lightblue">Introducción</span>.
@@ -103,5 +107,3 @@ Limitaciones
 1. Intervalo fijo: El intervalo de 5 segundos no es configurable dinámicamente.
 2. Dependencia del sistema: El programa debe ejecutarse en un entorno donde Python
 esté disponible.
-
-tests
